@@ -36,7 +36,7 @@ scratchpad/
 # Note on AI & Agent directories:
 # - _bmad/         -> TRACKED in private repo (contains prompt templates/workflows)
 # - _bmad-output/  -> TRACKED in private repo (contains planning artifacts/PRDs)
-# - .agent/        -> TRACKED in private repo (contains agent persona/rules)
+# - .agents/        -> TRACKED in private repo (contains agent persona/rules)
 #
 # These are omitted from this .gitignore so you can commit and sync them
 # across machines via your private 'development' branch.
