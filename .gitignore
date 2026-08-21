@@ -1,0 +1,51 @@
+# ==============================================================================
+# Security & Secrets (NEVER track on any repo/branch)
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# ==============================================================================
+# Python & Virtual Environments
+# ==============================================================================
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================================================================
+# uv & Python Build Artifacts
+# ==============================================================================
+.uv/
+build/
+dist/
+*.egg-info/
+
+# ==============================================================================
+# True Ephemeral AI Logs & Cache (Local runtime noise only)
+# ==============================================================================
+_bmad-logs/
+*.bmad.tmp
+temp/
+scratchpad/
+
+# Note on AI & Agent directories:
+# - _bmad/         -> TRACKED in private repo (contains prompt templates/workflows)
+# - _bmad-output/  -> TRACKED in private repo (contains planning artifacts/PRDs)
+# - .agent/        -> TRACKED in private repo (contains agent persona/rules)
+#
+# These are omitted from this .gitignore so you can commit and sync them
+# across machines via your private 'development' branch.
+
+# ==============================================================================
+# IDEs & System Metadata
+# ==============================================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
